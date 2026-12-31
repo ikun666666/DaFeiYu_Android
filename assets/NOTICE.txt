@@ -1,0 +1,4 @@
+本演示立绘以 YunYueSama 的设定图为参考，经 AI 重绘为透明正面图。https://github.com/YunYueSama/codex-deepseek-pet
+动作与图标以用户提供的立绘改编。角色原型 上善无形，女仆造型 ZipZipPipe，Q版参考 这个刀子真甜。改编图按 CC BY-NC-SA 4.0 分享 https://creativecommons.org/licenses/by-nc-sa/4.0/
+Live2D Cubism Core 5.1.0 © Live2D Inc. https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_en.html
+MOC3 建模工具 https://github.com/Wzhang3912/image2live2d （仅构建时使用）
